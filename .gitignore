@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.fseventsd
+.Spotlight-V100
+.Trashes
+
+# Editors
+.idea/
+.vscode/
+
+#Data
+.data/
+data/
+
+#venv
+venv/
+.venv/
+
+#Others
+.Rhistory
+__pycache__/
+project/generated/
+project/**/*.db
+project/**/*.index
+project/**/*.npy
+project/**/extracted_frames/
+project/debug_first_frame.png
